@@ -2,7 +2,11 @@
 
 **Author:** Gunal Kumar
 
-A collection of end-to-end machine learning and data science projects demonstrating classification, dimensionality reduction, ensemble methods, and model evaluation techniques.
+---
+
+## Portfolio Overview
+
+A collection of 8 end-to-end machine learning and data science projects covering classification, regression, NLP, dimensionality reduction, ensemble methods, regularization, and exploratory data analysis. Each project is self-contained with synthetic or built-in datasets — no external downloads required.
 
 ---
 
@@ -10,40 +14,26 @@ A collection of end-to-end machine learning and data science projects demonstrat
 
 | # | Project | Techniques | Dataset |
 |---|---------|-----------|---------|
-| 1 | [Heart Disease Classification](heart-disease-classification/) | PCA, Logistic Regression, AdaBoost | Synthetic Heart Disease (14 features, 303 samples) |
-| 2 | [Tumor Detection](tumor-detection/) | Random Forest, Feature Importance | sklearn Breast Cancer (569 samples) |
-| 3 | Customer Churn Prediction | XGBoost, SMOTE, ROC-AUC | Telecom Churn |
-| 4 | Housing Price Regression | Lasso, Ridge, ElasticNet | California Housing |
-| 5 | NLP Sentiment Analysis | TF-IDF, Naive Bayes, SVM | IMDB Reviews |
-
-> Projects 3–5 are planned and will be added in future iterations.
+| 1 | [Heart Disease Classification](heart-disease-classification/) | PCA, Logistic Regression, AdaBoost | Synthetic UCI-style (14 features, 303 samples) |
+| 2 | [Tumor Detection](tumor-detection/) | Random Forest, Feature Importance, StandardScaler | sklearn Breast Cancer (30 features, 569 samples) |
+| 3 | [Weather Prediction](weather-prediction/) | Linear Regression, Residual Analysis | Synthetic Austin Weather (7 features, 365 samples) |
+| 4 | [Spam Email NLP](spam-email-nlp/) | TF-IDF, Random Forest, GridSearchCV | Synthetic Emails (100 messages) |
+| 5 | [COVID-19 & Happiness Analysis](covid19-happiness-analysis/) | EDA, Correlation Analysis, Regression Plots | Synthetic Global Data (50 countries) |
+| 6 | [Customer Churn Prediction](customer-churn-prediction/) | Gradient Boosting, SMOTE, ROC-AUC | Synthetic Telecom (1000 customers) |
+| 7 | [Housing Price Regression](housing-price-regression/) | Lasso, Ridge, ElasticNet | California Housing (8 features, 20640 samples) |
+| 8 | [NLP Sentiment Analysis](nlp-sentiment-analysis/) | TF-IDF, SVM, Naive Bayes, Logistic Regression | Synthetic Movie Reviews (200 reviews) |
 
 ---
 
 ## How to Run
 
-### Prerequisites
-
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn
+cd <project-folder>
+python <script>.py
 ```
 
-### Execute a Script
-
-```bash
-# Heart Disease Classification
-cd heart-disease-classification
-python heart_disease_pca_adaboost.py
-
-# Tumor Detection
-cd tumor-detection
-python tumor_detection_random_forest.py
-```
-
-Each script is self-contained with `# %%` cell markers, making them compatible with:
-- **Jupyter Notebook** (via `jupytext` or VS Code interactive mode)
-- **Google Colab** (upload and run cells)
-- **Command line** (`python script.py`)
+Each script uses `# %%` cell markers — compatible with Jupyter, VS Code Interactive, Google Colab, or direct CLI execution.
 
 ---
 
@@ -52,35 +42,18 @@ Each script is self-contained with `# %%` cell markers, making them compatible w
 ```
 ml-data-science-projects/
 ├── README.md
-├── .gitignore
 ├── heart-disease-classification/
-│   └── heart_disease_pca_adaboost.py
-└── tumor-detection/
-    └── tumor_detection_random_forest.py
+├── tumor-detection/
+├── weather-prediction/
+├── spam-email-nlp/
+├── covid19-happiness-analysis/
+├── customer-churn-prediction/
+├── housing-price-regression/
+└── nlp-sentiment-analysis/
 ```
 
 ---
 
 ## License
 
-MIT License
-
-Copyright (c) 2024 Gunal Kumar
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+MIT License — Copyright (c) 2024 Gunal Kumar
